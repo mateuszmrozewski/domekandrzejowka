@@ -1,12 +1,12 @@
 ---
 title: Cennik
 permalink: /cennik/
-description: "Cennik wynajmu domku Andrzejówka: 3300 PLN za tydzień pobytu oraz opłaty dodatkowe."
+description: "Cennik wynajmu domku Andrzejówka: 3500 PLN za tydzień pobytu oraz opłaty dodatkowe."
 ---
 
 # Cennik
 
-<p class="price">Cena za tydzień pobytu: <strong>3300&nbsp;PLN</strong></p>
+<p class="price">Cena za tydzień pobytu: <strong>3500&nbsp;PLN</strong></p>
 
 ## Opłaty dodatkowe
 
